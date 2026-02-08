@@ -2,11 +2,11 @@
 
 ## Description
 This is a Single Page Application (SPA) built with React.  
-It allows users to view, add, and search personal projects dynamically.
+It allows users to view and search personal projects dynamically.
 
 ## Features
 - Display a list of projects
-- Add new projects using a form
+
 - Search projects dynamically
 - Responsive design
 - Component-based React structure
