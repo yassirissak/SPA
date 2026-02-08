@@ -1,5 +1,5 @@
 import { useState } from "react";
-import Header from "./components/Header";
+import Header from "./Header";
 import ProjectForm from "./components/Projectform";
 import SearchBar from "./components/SearchBar";
 import ProjectList from "./components/ProjectList";
